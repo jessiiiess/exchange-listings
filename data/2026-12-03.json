@@ -1,15 +1,15 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T18:31:31.902813+08:00",
+  "updatedAt": "2026-12-04T18:28:54.391351+08:00",
   "exchanges": {
     "binance": {
       "listings": [],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/detail/e881bca4de484755b172ec53141bd422",
             "https://www.binance.com/en/support/announcement/detail/a3ffb6df9de942a9bb40e19f904041e6",
@@ -21,9 +21,9 @@
         },
         "alpha": {
           "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "recordsChecked": 688,
           "missingListingTime": 0,
           "offlineRecords": 310,
@@ -82,9 +82,9 @@
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
@@ -99,9 +99,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xminimax-xzhongji-and-more-for-spot-trading",
             "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-soxx-xlf-and-sspc",
@@ -118,9 +118,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto",
             "https://announcements.bybit.com/en/article/new-listing-orochiusdt-perpetual-contract-in-innovation-zone-with-up-to-50x-leverage--art43ad358a137f/",
@@ -138,9 +138,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-aaplon-amznon-googlon-msfton-and-nvdaon",
             "https://www.kucoin.com/announcement/new-listings",
@@ -157,9 +157,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
@@ -192,9 +192,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://www.bitget.com/zh-CN/support/articles/12560603900875",
             "https://www.bitget.com/zh-CN/support/articles/12560603900849",
@@ -276,13 +276,38 @@
       }
     },
     "mexc": {
-      "listings": [],
+      "listings": [
+        {
+          "token": "MSIUSDT、SOUSDT、ARGXUSDT",
+          "type": "美股永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540098",
+          "announcedDate": "2026-12-03",
+          "timeBasis": "announcementDate",
+          "detail": "公告日期2026-12-03（仅日期精度）；摩托罗拉解决方案、南方公司、argenx，12月3日23:00（UTC+8）开盘，最高20倍，全仓及逐仓，24/7。"
+        },
+        {
+          "token": "QI",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540093",
+          "announcedDate": "2026-12-03",
+          "timeBasis": "announcementDate",
+          "detail": "公告日期2026-12-03（仅日期精度）；Meme+专区现货上线，精确开盘时分未取得。"
+        },
+        {
+          "token": "RITUALUSDT、奶蛙USDT、JEMUSDT、FOXCONNUSDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.mexc.com/announcements/article/mexc-copy-trade-now-supports-ritual-%E5%A5%B6%E8%9B%99-jem-and-foxconn-usdt-m-futures-17827791540079",
+          "announcedDate": "2026-12-03",
+          "timeBasis": "announcementDate",
+          "detail": "公告日期2026-12-03（仅日期精度）；合约跟单新增四对，最高杠杆及独立开通时分未取得。"
+        }
+      ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-03T18:31:31.902813+08:00",
-          "windowStart": "2026-12-01T18:00:00+08:00",
-          "windowEnd": "2026-12-03T18:31:31.902813+08:00",
+          "checkedAt": "2026-12-04T18:28:54.391351+08:00",
+          "windowStart": "2026-12-02T18:00:00+08:00",
+          "windowEnd": "2026-12-04T18:28:54.391351+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings",
             "https://www.mexc.com/announcements/new-listings?page=2",
