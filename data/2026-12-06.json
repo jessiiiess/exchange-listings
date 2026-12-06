@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T18:31:59.377377+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        },
+        "alpha": {
+          "status": "no_matches_in_returned_records",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "recordsChecked": 688,
+          "missingListingTime": 0,
+          "offlineRecords": 310,
+          "includesOfflineRecords": true,
+          "basis": "listingTime",
+          "latestListing": "2026-11-24T17:00:00+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ]
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "官方公开频道不提供完整历史活动覆盖。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。",
+          "recordsChecked": 10,
+          "pagesChecked": 1,
+          "paginationReachedLowerBound": true,
+          "unresolvedCandidates": []
+        }
+      }
+    },
+    "mexc": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    }
+  }
+}

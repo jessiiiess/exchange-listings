@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T18:33:40.515505+08:00",
+  "updatedAt": "2026-12-06T18:31:59.377377+08:00",
   "exchanges": {
     "binance": {
       "listings": [],
@@ -9,9 +9,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48"
           ],
@@ -19,9 +19,9 @@
         },
         "alpha": {
           "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "recordsChecked": 688,
           "missingListingTime": 0,
           "offlineRecords": 310,
@@ -34,9 +34,9 @@
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
@@ -49,9 +49,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings"
           ],
@@ -64,9 +64,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
@@ -79,9 +79,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings"
           ],
@@ -94,9 +94,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
@@ -120,9 +120,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
@@ -139,9 +139,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-05T18:33:40.515505+08:00",
-          "windowStart": "2026-12-03T18:00:00+08:00",
-          "windowEnd": "2026-12-05T18:33:40.515505+08:00",
+          "checkedAt": "2026-12-06T18:31:59.377377+08:00",
+          "windowStart": "2026-12-04T18:00:00+08:00",
+          "windowEnd": "2026-12-06T18:31:59.377377+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings"
           ],
