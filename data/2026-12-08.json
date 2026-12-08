@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T18:33:51.688177+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [
+        {
+          "token": "COSTB/USDT、XIAOMIB/USDT、ZHONGJIB/USDT",
+          "type": "现货（bStocks）",
+          "url": "https://www.binance.com/en/support/announcement/detail/153f84a0fadc4700aa48f1725ad164f9",
+          "detail": "公告日期12月8日；小米、中际旭创12月9日13:00（UTC+8）现货开盘，Costco 20:00；闪兑于各现货上线后一小时内开放，支持BTC、USDT及其他代币。",
+          "announcedDate": "2026-12-08",
+          "timeBasis": "announcementDate"
+        },
+        {
+          "token": "COSTB/USDT、XIAOMIB/USDT、ZHONGJIB/USDT",
+          "type": "闪兑",
+          "url": "https://www.binance.com/en/support/announcement/detail/153f84a0fadc4700aa48f1725ad164f9",
+          "detail": "公告日期12月8日；小米、中际旭创12月9日13:00（UTC+8）现货开盘，Costco 20:00；闪兑于各现货上线后一小时内开放，支持BTC、USDT及其他代币。",
+          "announcedDate": "2026-12-08",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        },
+        "alpha": {
+          "status": "no_matches_in_returned_records",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "recordsChecked": 688,
+          "missingListingTime": 0,
+          "offlineRecords": 310,
+          "includesOfflineRecords": true,
+          "basis": "listingTime",
+          "latestListing": "2026-11-24T17:00:00+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ]
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "官方公开频道不提供完整历史活动覆盖。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [
+        {
+          "token": "ZKUSD",
+          "type": "X-Perp 合约",
+          "url": "https://www.okx.com/help/okx-to-list-zkusd-zetausd-memeusd-x-perps",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 18:00（UTC+8）；官方称Expiry Perps (X-Perp)。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T18:00:00+08:00"
+        },
+        {
+          "token": "ZETAUSD",
+          "type": "X-Perp 合约",
+          "url": "https://www.okx.com/help/okx-to-list-zkusd-zetausd-memeusd-x-perps",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 18:15（UTC+8）；官方称Expiry Perps (X-Perp)。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T18:15:00+08:00"
+        },
+        {
+          "token": "MEMEUSD",
+          "type": "X-Perp 合约",
+          "url": "https://www.okx.com/help/okx-to-list-zkusd-zetausd-memeusd-x-perps",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 18:30（UTC+8）；官方称Expiry Perps (X-Perp)。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T18:30:00+08:00"
+        },
+        {
+          "token": "SOXXUSD",
+          "type": "股票ETF X-Perp",
+          "url": "https://www.okx.com/help/okx-to-list-soxxusd-equity-x-perps",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 17:30（UTC+8）；官方称Expiry Perps (X-Perp)。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T17:30:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [
+        {
+          "token": "DAMDUSDT",
+          "type": "股票ETF永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-damdusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--artccc1517e9e6a/",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 19:00（UTC+8），最高25倍、USDT结算、24/7。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T19:00:00+08:00"
+        },
+        {
+          "token": "QBTSUSDT",
+          "type": "美股永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-qbtsusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--art16ec64535ab8/",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 19:00（UTC+8），最高25倍、USDT结算、24/7。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T19:00:00+08:00"
+        },
+        {
+          "token": "RBLXUSDT",
+          "type": "美股永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-rblxusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--art4297e3c0bcba/",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 19:00（UTC+8），最高25倍、USDT结算、24/7。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T19:00:00+08:00"
+        },
+        {
+          "token": "ANUUUSDT",
+          "type": "股票ETF永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-anuuusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--arta38ea1741304/",
+          "detail": "公告日期2026-12-08，时分未披露；开盘2026-12-08 19:00（UTC+8），最高25倍、USDT结算、24/7。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08",
+          "launchAt": "2026-12-08T19:00:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "rACDC/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902589",
+          "detail": "现货跟单开放；公告时间2026-12-08T13:41:00.162000+08:00（UTC+8），独立开通时分未披露。",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-08T13:41:00.162000+08:00"
+        },
+        {
+          "token": "rINMD/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902536",
+          "detail": "现货跟单开放；公告时间2026-12-08T03:36:00.180000+08:00（UTC+8），独立开通时分未披露。",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-08T03:36:00.180000+08:00"
+        },
+        {
+          "token": "rAPMD/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902534",
+          "detail": "现货跟单开放；公告时间2026-12-08T01:36:00.130000+08:00（UTC+8），独立开通时分未披露。",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-08T01:36:00.130000+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。",
+          "recordsChecked": 20,
+          "pagesChecked": 2,
+          "paginationReachedLowerBound": true,
+          "unresolvedCandidates": [
+            {
+              "annId": "12560603902588",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持11个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902588",
+              "cTime": "1796705460479"
+            },
+            {
+              "annId": "12560603902587",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持20个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902587",
+              "cTime": "1796704860398"
+            },
+            {
+              "annId": "12560603902583",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持3个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902583",
+              "cTime": "1796701260183"
+            },
+            {
+              "annId": "12560603902492",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持3个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902492",
+              "cTime": "1796632860453"
+            },
+            {
+              "annId": "12560603902490",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902490",
+              "cTime": "1796629260095"
+            },
+            {
+              "annId": "12560603902463",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902463",
+              "cTime": "1796621760151"
+            },
+            {
+              "annId": "12560603902405",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持6个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902405",
+              "cTime": "1796618160632"
+            },
+            {
+              "annId": "12560603902397",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持12个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902397",
+              "cTime": "1796615760162"
+            },
+            {
+              "annId": "12560603902395",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持20个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902395",
+              "cTime": "1796615161102"
+            },
+            {
+              "annId": "12560603902394",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持20个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902394",
+              "cTime": "1796614560607"
+            },
+            {
+              "annId": "12560603902387",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902387",
+              "cTime": "1796610960345"
+            }
+          ]
+        }
+      }
+    },
+    "mexc": {
+      "listings": [
+        {
+          "token": "EWUSDT、FFIVUSDT、SSTOCKUSDT、DAMDUSDT、ANDDUSDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.mexc.com/announcements/article/mexc-copy-trade-now-supports-ew-ffiv-sstock-damd-and-andd-usdt-m-futures-17827791540183",
+          "detail": "公告日期2026-12-08（仅相对时间，时分未披露）；5个股票合约新增跟单，最高均20倍。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
+          "windowStart": "2026-12-06T18:00:00+08:00",
+          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    }
+  }
+}
