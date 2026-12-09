@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T18:33:51.688177+08:00",
+  "updatedAt": "2026-12-09T18:30:49.235811+08:00",
   "exchanges": {
     "binance": {
       "listings": [
@@ -26,9 +26,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48"
           ],
@@ -36,9 +36,9 @@
         },
         "alpha": {
           "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "recordsChecked": 688,
           "missingListingTime": 0,
           "offlineRecords": 310,
@@ -51,9 +51,9 @@
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
@@ -103,9 +103,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings"
           ],
@@ -155,9 +155,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
@@ -170,9 +170,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings"
           ],
@@ -185,9 +185,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
@@ -222,14 +222,30 @@
           "detail": "现货跟单开放；公告时间2026-12-08T01:36:00.130000+08:00（UTC+8），独立开通时分未披露。",
           "timeBasis": "announcementTime",
           "announcedAt": "2026-12-08T01:36:00.130000+08:00"
+        },
+        {
+          "token": "rNMAX/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902613",
+          "detail": "现货跟单开放；公告时间2026-12-08T18:41:00.422000+08:00（UTC+8），独立开通时分未披露。",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-08T18:41:00.422000+08:00"
+        },
+        {
+          "token": "SPYMUSDT、SPMOUSDT、AVUVUSDT、VXUSUSDT、DAMDUSDT、NVDUSDT、ANDDUSDT、ANUUUSDT",
+          "type": "股票ETF永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902622",
+          "detail": "公告日期12月8日；正文称当日（UTC+8）已上线8个股票/ETF永续，USDT结算、24/7、资金费每8小时；未披露最高杠杆和独立开盘时分。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-08"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
@@ -238,6 +254,46 @@
           "pagesChecked": 2,
           "paginationReachedLowerBound": true,
           "unresolvedCandidates": [
+            {
+              "annId": "12560603902690",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持3个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902690",
+              "cTime": "1796798160238"
+            },
+            {
+              "annId": "12560603902685",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持3个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902685",
+              "cTime": "1796794861596"
+            },
+            {
+              "annId": "12560603902624",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 合约跟单已支持5个永续合约 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902624",
+              "cTime": "1796747160295"
+            },
+            {
+              "annId": "12560603902622",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 关于上线 SPYMUSDT、SPMOUSDT、AVUVUSDT、VXUSUSDT、DAMDUSDT、NVDUSDT、ANDDUSDT、ANUUUSDT 股票永续合约的公告",
+              "annType": "coin_listings",
+              "annSubType": "futures",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902622",
+              "cTime": "1796741741000"
+            },
             {
               "annId": "12560603902588",
               "annDesc": "coin_listings",
@@ -327,26 +383,6 @@
               "language": "zh_CN",
               "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902395",
               "cTime": "1796615161102"
-            },
-            {
-              "annId": "12560603902394",
-              "annDesc": "coin_listings",
-              "annTitle": "Bitget 现货跟单已支持20个交易对 ",
-              "annType": "coin_listings",
-              "annSubType": "copy_trading",
-              "language": "zh_CN",
-              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902394",
-              "cTime": "1796614560607"
-            },
-            {
-              "annId": "12560603902387",
-              "annDesc": "coin_listings",
-              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
-              "annType": "coin_listings",
-              "annSubType": "copy_trading",
-              "language": "zh_CN",
-              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902387",
-              "cTime": "1796610960345"
             }
           ]
         }
@@ -366,9 +402,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-08T18:33:51.688177+08:00",
-          "windowStart": "2026-12-06T18:00:00+08:00",
-          "windowEnd": "2026-12-08T18:33:51.688177+08:00",
+          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
+          "windowStart": "2026-12-07T18:00:00+08:00",
+          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings"
           ],
