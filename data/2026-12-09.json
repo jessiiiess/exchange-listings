@@ -1,42 +1,51 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T18:30:49.235811+08:00",
+  "updatedAt": "2026-12-10T18:34:29.475854+08:00",
   "exchanges": {
     "binance": {
       "listings": [],
-      "alpha": [],
+      "alpha": [
+        {
+          "token": "Saturn (STRN)",
+          "type": "Alpha",
+          "url": "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list",
+          "detail": "Alpha上线时间2026-12-09T19:00:00+08:00（UTC+8）；BSC；合约0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+          "launchAt": "2026-12-09T19:00:00+08:00",
+          "timeBasis": "listingTime"
+        }
+      ],
       "wallet": [],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48"
           ],
           "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
         },
         "alpha": {
-          "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
-          "recordsChecked": 688,
+          "status": "matches_in_returned_records",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
+          "recordsChecked": 689,
           "missingListingTime": 0,
           "offlineRecords": 310,
           "includesOfflineRecords": true,
           "basis": "listingTime",
-          "latestListing": "2026-11-24T17:00:00+08:00",
+          "latestListing": "2026-12-09T19:00:00+08:00",
           "sources": [
             "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
           ]
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
@@ -81,14 +90,32 @@
           "timeBasis": "announcementDate",
           "announcedDate": "2026-12-09",
           "launchAt": "2026-12-10T15:00:00+08:00"
+        },
+        {
+          "token": "STRNUSD",
+          "type": "X-Perp 合约",
+          "url": "https://www.okx.com/help/okx-to-list-strnusd-x-perp",
+          "detail": "公告日期12月9日；当日21:15（UTC+8）开放Expiry Perps (X-Perp)。",
+          "announcedDate": "2026-12-09",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-09T21:15:00+08:00"
+        },
+        {
+          "token": "Saturn (STRN) / STRN/USDT",
+          "type": "永续合约",
+          "url": "https://www.okx.com/help/okx-to-list-perpetual-future-for-strn-crypto",
+          "detail": "公告日期12月9日；当日21:00（UTC+8）开盘；USDT永续最高20倍，资金费每4小时。",
+          "announcedDate": "2026-12-09",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-09T21:00:00+08:00"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings"
           ],
@@ -97,13 +124,22 @@
       }
     },
     "bybit": {
-      "listings": [],
+      "listings": [
+        {
+          "token": "Saturn (STRN) / STRNUSDT",
+          "type": "永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-strnusdt-perpetual-contract-in-innovation-zone-with-up-to-20x-leverage--art7aa853a21658/",
+          "detail": "公告日期12月9日；创新区USDT永续，最高20倍，正文称已开放，准确开盘时分未披露。",
+          "announcedDate": "2026-12-09",
+          "timeBasis": "announcementDate"
+        }
+      ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
@@ -116,9 +152,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings"
           ],
@@ -131,9 +167,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
@@ -152,14 +188,22 @@
           "detail": "现货跟单开放；公告时间2026-12-09T12:36:00.644000+08:00（UTC+8），独立开通时分未披露。",
           "timeBasis": "announcementTime",
           "announcedAt": "2026-12-09T12:36:00.644000+08:00"
+        },
+        {
+          "token": "HONUSDT、QTUMETFUSDT、NTSKUSDT、CIBRUSDT",
+          "type": "股票/ETF永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902789",
+          "detail": "公告日期12月9日；当日（UTC+8）已上线，最高20倍，USDT结算，24/7，资金费每8小时。",
+          "announcedDate": "2026-12-09",
+          "timeBasis": "announcementDate"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
@@ -317,9 +361,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-09T18:30:49.235811+08:00",
-          "windowStart": "2026-12-07T18:00:00+08:00",
-          "windowEnd": "2026-12-09T18:30:49.235811+08:00",
+          "checkedAt": "2026-12-10T18:34:29.475854+08:00",
+          "windowStart": "2026-12-08T18:00:00+08:00",
+          "windowEnd": "2026-12-10T18:34:29.475854+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings"
           ],
