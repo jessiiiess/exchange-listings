@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T18:31:15.339564+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        },
+        "alpha": {
+          "status": "matches_in_returned_records",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "recordsChecked": 690,
+          "missingListingTime": 0,
+          "offlineRecords": 310,
+          "includesOfflineRecords": true,
+          "basis": "listingTime",
+          "latestListing": "2026-12-11T17:00:00+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ]
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "官方公开频道不提供完整历史活动覆盖。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "rNSSC/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603902977",
+          "detail": "公告时间2026-12-12T15:41:00.115000+08:00（UTC+8）；现货跟单开放，独立开通时分未披露。",
+          "announcedDate": "2026-12-12",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。",
+          "recordsChecked": 10,
+          "pagesChecked": 1,
+          "paginationReachedLowerBound": true,
+          "unresolvedCandidates": [
+            {
+              "annId": "12560603902981",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902981",
+              "cTime": "1797068160440"
+            },
+            {
+              "annId": "12560603902946",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持7个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902946",
+              "cTime": "1796974860206"
+            },
+            {
+              "annId": "12560603902944",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持10个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902944",
+              "cTime": "1796971260075"
+            },
+            {
+              "annId": "12560603902940",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持3个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902940",
+              "cTime": "1796967360197"
+            },
+            {
+              "annId": "12560603902914",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持3个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902914",
+              "cTime": "1796960460193"
+            },
+            {
+              "annId": "12560603902882",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持15个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603902882",
+              "cTime": "1796896260266"
+            }
+          ]
+        }
+      }
+    },
+    "mexc": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-12T18:31:15.339564+08:00",
+          "windowStart": "2026-12-10T18:00:00+08:00",
+          "windowEnd": "2026-12-12T18:31:15.339564+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings"
+          ],
+          "limitation": "已检查官方主分类；附属分类或完整分页未全部穷尽。"
+        }
+      }
+    }
+  }
+}
