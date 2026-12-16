@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-16T18:36:09.541860+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [
+        {
+          "token": "EURUSDUSDC、GBPUSDUSDC、USDJPYUSDC",
+          "type": "外汇永续合约",
+          "url": "https://www.binance.com/en/support/announcement/detail/fb1d142e0ac148b29bfde744e5f50928",
+          "detail": "公告12月15日，时区未明不换算时分；12月18日16:30、16:35、16:40（UTC+8）依次开盘；USDC结算，最高100倍，24/7。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48",
+            "https://www.binance.com/en/support/announcement/detail/fb1d142e0ac148b29bfde744e5f50928"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        },
+        "alpha": {
+          "status": "no_matches_in_returned_records",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "recordsChecked": 690,
+          "missingListingTime": 0,
+          "offlineRecords": 311,
+          "includesOfflineRecords": true,
+          "basis": "listingTime",
+          "latestListing": "2026-12-11T17:00:00+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ]
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [
+        {
+          "token": "EURC/USDC",
+          "type": "现货",
+          "url": "https://www.okx.com/help/nova-listagem-eurc-usdc",
+          "detail": "公告12月15日；巴西区域EURC/USDC现货已开放，独立开盘时分未披露。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings",
+            "https://www.okx.com/help/nova-listagem-eurc-usdc"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [
+        {
+          "token": "XPDUSDT（钯金）",
+          "type": "TradFi商品永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-xpdusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art53f2abe92016/",
+          "detail": "公告12月15日，仅日期；已开放，开盘时分未披露；USDT结算，最高100倍，24/7，资金费每8小时。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate"
+        },
+        {
+          "token": "NATGASUSDT（天然气）",
+          "type": "TradFi商品永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-natgasusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art3ff392e77ee6/",
+          "detail": "公告12月15日，仅日期；已开放，开盘时分未披露；USDT结算，最高100倍，24/7，资金费每8小时。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate"
+        },
+        {
+          "token": "XCUUSDT（铜）",
+          "type": "TradFi商品永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-xcuusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--arte7714ab3a94a/",
+          "detail": "公告12月15日，仅日期；已开放，开盘时分未披露；USDT结算，最高100倍，24/7，资金费每8小时。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate"
+        },
+        {
+          "token": "XPTUSDT（铂金）",
+          "type": "TradFi商品永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-xptusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art952ff293ccbe/",
+          "detail": "公告12月15日，仅日期；已开放，开盘时分未披露；USDT结算，最高100倍，24/7，资金费每8小时。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto",
+            "https://announcements.bybit.com/en/article/new-listing-xpdusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art53f2abe92016/",
+            "https://announcements.bybit.com/en/article/new-listing-natgasusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art3ff392e77ee6/",
+            "https://announcements.bybit.com/en/article/new-listing-xcuusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--arte7714ab3a94a/",
+            "https://announcements.bybit.com/en/article/new-listing-xptusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art952ff293ccbe/"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [
+        {
+          "token": "GenLayer (GEN)：GEN/USDT",
+          "type": "现货",
+          "url": "https://www.kucoin.com/announcement/en-world-premiere-genlayer-gen-listed-on-kucoin-1",
+          "detail": "公告12月15日，页面时区未注明；Base网络，12月15日20:00（UTC+8）开盘，19:00–20:00集合竞价。",
+          "announcedDate": "2026-12-15",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-15T20:00:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings",
+            "https://www.kucoin.com/announcement/en-world-premiere-genlayer-gen-listed-on-kucoin-1"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [
+        {
+          "token": "GenLayer (GEN)：GEN/USDT",
+          "type": "现货",
+          "url": "https://www.gate.com/zh/announcements/article/103331",
+          "detail": "公告12月15日17:58（UTC+8）；GEN/USDT于当日20:00（UTC+8）开放。",
+          "announcedAt": "2026-12-15T17:58:00+08:00",
+          "timeBasis": "announcementTime",
+          "launchAt": "2026-12-15T20:00:00+08:00"
+        },
+        {
+          "token": "GenLayer (GEN)：GEN/USDT",
+          "type": "闪兑",
+          "url": "https://www.gate.com/zh/announcements/article/103331",
+          "detail": "公告12月15日17:58（UTC+8）；GEN/USDT于当日21:00（UTC+8）开放（闪兑实际以币种状态为准）。",
+          "announcedAt": "2026-12-15T17:58:00+08:00",
+          "timeBasis": "announcementTime",
+          "launchAt": "2026-12-15T21:00:00+08:00"
+        },
+        {
+          "token": "BTCUSD、ETHUSD",
+          "type": "CFD",
+          "url": "https://www.gate.com/zh/announcements/article/103314",
+          "detail": "公告12月15日11:30（UTC+8），已上线；固定200倍，USDx结算；每日07:00至次日06:00（UTC+8）交易，独立首次开盘时分未披露。",
+          "announcedAt": "2026-12-15T11:30:00+08:00",
+          "timeBasis": "announcementTime"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi",
+            "https://www.gate.com/zh/announcements/article/103331",
+            "https://www.gate.com/zh/announcements/article/103314"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "rIMMX/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903280",
+          "detail": "公告2026-12-15T16:41:00.439000+08:00（UTC+8）；现货跟单已开放，独立开通时分未披露。",
+          "announcedAt": "2026-12-15T16:41:00.439000+08:00",
+          "timeBasis": "announcementTime"
+        },
+        {
+          "token": "rKURA/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903226",
+          "detail": "公告2026-12-15T11:41:00.315000+08:00（UTC+8）；现货跟单已开放，独立开通时分未披露。",
+          "announcedAt": "2026-12-15T11:41:00.315000+08:00",
+          "timeBasis": "announcementTime"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10",
+            "https://www.bitget.com/zh-CN/support/articles/12560603903280",
+            "https://www.bitget.com/zh-CN/support/articles/12560603903226"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    },
+    "mexc": {
+      "listings": [
+        {
+          "token": "TWO",
+          "type": "现货（创新区迁移）",
+          "url": "https://www.mexc.com/announcements/article/mexc-moves-two-to-innovation-zone-17827791540365",
+          "detail": "12月15日17:47（UTC+8）由Meme+转入现货创新区；SOL网络。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-15T17:47:00+08:00"
+        },
+        {
+          "token": "HODL/USDT",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540361",
+          "detail": "仅取得相对公告时间；按可核实上线时间归档：12月15日15:45（UTC+8），SOL网络，Meme+专区。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-15T15:45:00+08:00"
+        },
+        {
+          "token": "NANA/USDT",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540358",
+          "detail": "仅取得相对公告时间；按可核实上线时间归档：12月15日14:10（UTC+8），ROBINHOOD网络，Meme+专区。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-15T14:10:00+08:00"
+        },
+        {
+          "token": "BROK/USDT",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540371",
+          "detail": "仅取得相对公告时间；按可核实上线时间归档：12月15日21:10（UTC+8），SOL网络，Meme+专区。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-15T21:10:00+08:00"
+        },
+        {
+          "token": "VXUSUSDT",
+          "type": "美股ETF永续合约",
+          "url": "https://www.mexc.com/announcements/article/mexc-to-list-vxus-stock-futures-on-dec-15-17827791540379",
+          "detail": "公告仅相对时间；12月15日19:45（UTC+8）开盘，最高20倍，全仓/逐仓、24/7；追踪Vanguard海外股票ETF。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-15T19:45:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
+          "windowStart": "2026-12-14T18:00:00+08:00",
+          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings",
+            "https://www.mexc.com/announcements/article/mexc-moves-two-to-innovation-zone-17827791540365",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540361",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540358",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540371",
+            "https://www.mexc.com/announcements/article/mexc-to-list-vxus-stock-futures-on-dec-15-17827791540379"
+          ],
+          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+        }
+      }
+    }
+  }
+}
