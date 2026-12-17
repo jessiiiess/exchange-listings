@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T18:35:52.452583+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48",
+            "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
+            "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        },
+        "alpha": {
+          "status": "failed",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ],
+          "limitation": "本次官方token list请求HTTP 403；未复用旧快照。"
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [
+        {
+          "token": "XPTUSD、XPDUSD、XCUUSD",
+          "type": "商品X-Perps",
+          "url": "https://www.okx.com/help/okx-to-list-xptusd-xpdusd-and-xcuusd-commodity-x-perps",
+          "detail": "公告12月17日，仅日期；铂金、钯金、铜商品X-Perps，当日17:30、17:45、18:00（UTC+8）依次开盘；杠杆上限未披露。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings",
+            "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
+            "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [
+        {
+          "token": "STRCUSDT",
+          "type": "股票及ETF永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-strcusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artd9b773a5e400/",
+          "detail": "公告12月17日，仅日期；当日19:00（UTC+8）开盘，USDT结算，最高25倍、24/7。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-17T19:00:00+08:00"
+        },
+        {
+          "token": "IVVUSDT",
+          "type": "股票及ETF永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-ivvusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artbd85f771eeff/",
+          "detail": "公告12月17日，仅日期；当日19:00（UTC+8）开盘，USDT结算，最高25倍、24/7。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-17T19:00:00+08:00"
+        },
+        {
+          "token": "KREUSDT",
+          "type": "股票及ETF永续合约",
+          "url": "https://announcements.bybit.com/en/article/new-listing-listing-of-kreusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artbbe3b612693d/",
+          "detail": "公告12月17日，仅日期；当日19:00（UTC+8）开盘，USDT结算，最高25倍、24/7。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-17T19:00:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings",
+            "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "rFBP/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903568",
+          "detail": "公告2026-12-17T13:36:00.228000+08:00（UTC+8）；现货跟单已开放，独立开通时分未披露。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-17T13:36:00.228000+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。",
+          "unresolvedCandidates": [
+            {
+              "annId": "12560603903570",
+              "annDesc": "coin_listings",
+              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
+              "annType": "coin_listings",
+              "annSubType": "copy_trading",
+              "language": "zh_CN",
+              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603903570",
+              "cTime": "1797489660300"
+            }
+          ]
+        }
+      }
+    },
+    "mexc": {
+      "listings": [
+        {
+          "token": "PINOUSDT",
+          "type": "永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540418",
+          "detail": "公告仅相对时间；2026-12-17 17:30（UTC+8）开盘；创新区，最高20倍，全仓/逐仓。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-17T17:30:00+08:00"
+        },
+        {
+          "token": "PINO/USDT",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540413",
+          "detail": "公告12月17日，仅相对时间；当日14:40（UTC+8）上线Meme+，SOL网络。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-17T14:40:00+08:00"
+        },
+        {
+          "token": "AGENCUSDT、IVVUSDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.mexc.com/announcements/article/mexc-copy-trade-now-supports-agenc-and-ivv-usdt-m-futures-17827791540409",
+          "detail": "公告12月17日，仅相对时间；新增USDT合约跟单，最高均20倍；IVV为ETF，开通时分未披露。",
+          "announcedDate": "2026-12-17",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
+          ],
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+        }
+      }
+    }
+  }
+}

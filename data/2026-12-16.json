@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T18:36:09.541860+08:00",
+  "updatedAt": "2026-12-17T18:35:52.452583+08:00",
   "exchanges": {
     "binance": {
       "listings": [
@@ -35,40 +35,35 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48",
             "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
             "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         },
         "alpha": {
-          "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
-          "recordsChecked": 690,
-          "missingListingTime": 0,
-          "offlineRecords": 311,
-          "includesOfflineRecords": true,
-          "basis": "listingTime",
-          "latestListing": "2026-12-11T17:00:00+08:00",
+          "status": "failed",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
-          ]
+          ],
+          "limitation": "本次官方token list请求HTTP 403；未复用旧快照。"
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     },
@@ -89,20 +84,29 @@
           "detail": "公告12月16日；Unified股票代币，支持Solana/X Layer；前三对12月17日15:00、15:30、16:00，其余12月18日15:00、15:30、16:00、16:30（UTC+8）开盘；各提前1小时预开盘。",
           "announcedDate": "2026-12-16",
           "timeBasis": "announcementDate"
+        },
+        {
+          "token": "META/USDⓈ、MAGS/USDⓈ",
+          "type": "股票及ETF永续合约",
+          "url": "https://www.okx.com/help/okx-to-list-exchange-os-perpetual-futures-for-meta-mags",
+          "detail": "公告12月16日，仅日期；Exchange OS链上永续，12月17日15:15（UTC+8）开盘；24/7、每小时资金费。",
+          "announcedDate": "2026-12-16",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-17T15:15:00+08:00"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings",
             "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
             "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     },
@@ -111,13 +115,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     },
@@ -136,14 +140,14 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings",
             "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     },
@@ -152,15 +156,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
             "https://www.gate.com/zh/announcements/tradfi"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     },
@@ -169,13 +173,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     },
@@ -215,22 +219,37 @@
           "timeBasis": "announcementDate",
           "launchAt": "2026-12-16T19:30:00+08:00",
           "detail": "公告12月16日，仅相对时间；当日19:30（UTC+8）开盘，追踪iShares Core S&P 500 ETF；最高20倍，全仓/逐仓、24/7。"
+        },
+        {
+          "token": "AGENCUSDT",
+          "type": "永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540407",
+          "detail": "公告仅相对时间；2026-12-16 21:59（UTC+8）开盘；创新区，最高20倍，全仓/逐仓。",
+          "announcedDate": "2026-12-16",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-16T21:59:00+08:00"
+        },
+        {
+          "token": "AGENC",
+          "type": "现货（创新区迁移）",
+          "url": "https://www.mexc.com/announcements/article/mexc-moves-agenc-to-innovation-zone-17827791540400",
+          "detail": "仅取得相对公告时间；按上线时间归档，12月16日21:26（UTC+8）由Meme+迁入创新区，SOL网络。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-16T21:26:00+08:00"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-16T18:36:09.541860+08:00",
-          "windowStart": "2026-12-14T18:00:00+08:00",
-          "windowEnd": "2026-12-16T18:36:09.541860+08:00",
+          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
+          "windowStart": "2026-12-15T18:00:00+08:00",
+          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
-            "https://www.mexc.com/announcements/article/first-in-market-17827791540377",
-            "https://www.mexc.com/announcements/article/mexc-copy-trade-now-supports-gen-brok-hodl-and-vxus-usdt-m-futures-17827791540380",
-            "https://www.mexc.com/announcements/article/mexc-to-list-ivv-stock-futures-on-dec-16-17827791540392"
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
           ],
-          "limitation": "已读取官方分类及发现的公告正文；附属分类或完整历史分页未穷尽。"
+          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
         }
       }
     }
