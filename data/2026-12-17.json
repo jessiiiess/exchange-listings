@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T18:35:52.452583+08:00",
+  "updatedAt": "2026-12-18T18:28:17.485015+08:00",
   "exchanges": {
     "binance": {
       "listings": [],
@@ -9,21 +9,21 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48",
             "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
             "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         },
         "alpha": {
           "status": "failed",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
           ],
@@ -31,13 +31,13 @@
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     },
@@ -55,15 +55,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings",
             "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
             "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     },
@@ -100,13 +100,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     },
@@ -115,14 +115,14 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings",
             "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     },
@@ -131,15 +131,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
             "https://www.gate.com/zh/announcements/tradfi"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     },
@@ -158,25 +158,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。",
-          "unresolvedCandidates": [
-            {
-              "annId": "12560603903570",
-              "annDesc": "coin_listings",
-              "annTitle": "Bitget 现货跟单已支持2个交易对 ",
-              "annType": "coin_listings",
-              "annSubType": "copy_trading",
-              "language": "zh_CN",
-              "annUrl": "https://www.bitget.com/zh-CN/support/articles/12560603903570",
-              "cTime": "1797489660300"
-            }
-          ]
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     },
@@ -207,20 +195,28 @@
           "detail": "公告12月17日，仅相对时间；新增USDT合约跟单，最高均20倍；IVV为ETF，开通时分未披露。",
           "announcedDate": "2026-12-17",
           "timeBasis": "announcementDate"
+        },
+        {
+          "token": "Alkermes (ALKS)：ALKSUSDT",
+          "type": "美股永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540424",
+          "detail": "仅相对公告时间，按上线时间归档；12月17日20:00（UTC+8）开盘，最高20倍、全仓/逐仓、24/7。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-17T20:00:00+08:00"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-17T18:35:52.452583+08:00",
-          "windowStart": "2026-12-15T18:00:00+08:00",
-          "windowEnd": "2026-12-17T18:35:52.452583+08:00",
+          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
+          "windowStart": "2026-12-16T18:00:00+08:00",
+          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
           ],
-          "limitation": "主分类与已发现正文已检查，附属分类及历史分页未穷尽。"
+          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
         }
       }
     }
