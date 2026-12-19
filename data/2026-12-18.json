@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T18:28:17.485015+08:00",
+  "updatedAt": "2026-12-19T18:36:07.827380+08:00",
   "exchanges": {
     "binance": {
       "listings": [
@@ -18,35 +18,35 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48",
             "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
             "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         },
         "alpha": {
           "status": "failed",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
           ],
-          "limitation": "本次官方token list请求HTTP 403；未复用旧快照。"
+          "limitation": "本次token list请求HTTP 403，未复用旧快照。"
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     },
@@ -55,15 +55,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings",
             "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
             "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     },
@@ -72,13 +72,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     },
@@ -97,14 +97,14 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings",
             "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     },
@@ -132,15 +132,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
             "https://www.gate.com/zh/announcements/tradfi"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     },
@@ -159,13 +159,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     },
@@ -178,20 +178,28 @@
           "detail": "公告12月18日，仅相对时间；新增USDT合约跟单，最高均20倍；ALKS为Alkermes股票，独立开通时分未披露。",
           "announcedDate": "2026-12-18",
           "timeBasis": "announcementDate"
+        },
+        {
+          "token": "Wolfspeed (WOLF)：WOLFUSDT",
+          "type": "美股永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540446",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-18T19:30:00+08:00",
+          "detail": "仅相对公告时间，按可核实上线时间归档；12月18日19:30（UTC+8）开盘，最高20倍、全仓/逐仓、24/7。"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-18T18:28:17.485015+08:00",
-          "windowStart": "2026-12-16T18:00:00+08:00",
-          "windowEnd": "2026-12-18T18:28:17.485015+08:00",
+          "checkedAt": "2026-12-19T18:36:07.827380+08:00",
+          "windowStart": "2026-12-17T18:00:00+08:00",
+          "windowEnd": "2026-12-19T18:36:07.827380+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
           ],
-          "limitation": "已检查主分类和发现的正文；附属分类及完整历史分页未穷尽。"
+          "limitation": "已检查主分类及发现正文；完整附属分类与分页未穷尽。Gate部分来源返回陈旧页面，未据此认定无新增。"
         }
       }
     }
