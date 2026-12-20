@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T18:35:52.578201+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48",
+            "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
+            "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        },
+        "alpha": {
+          "status": "failed",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ],
+          "limitation": "本次官方token list请求HTTP 403，未复用旧快照。"
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings",
+            "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
+            "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings",
+            "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "rTAC/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903780",
+          "announcedAt": "2026-12-20T16:41:00.078000+08:00",
+          "timeBasis": "announcementTime",
+          "detail": "公告2026-12-20T16:41:00.078000+08:00（UTC+8）；现货跟单已开放，独立开通时分未披露。"
+        },
+        {
+          "token": "rLILAK/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903771",
+          "announcedAt": "2026-12-20T01:41:00.092000+08:00",
+          "timeBasis": "announcementTime",
+          "detail": "公告2026-12-20T01:41:00.092000+08:00（UTC+8）；现货跟单已开放，独立开通时分未披露。"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    },
+    "mexc": {
+      "listings": [
+        {
+          "token": "善绵绵",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540450",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-20T14:30:00+08:00",
+          "detail": "公告仅相对时间，按可核实上线时间归档；12月20日14:30（UTC+8）上线Meme+专区，BSC网络。"
+        },
+        {
+          "token": "QUADRA",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540449",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-20T12:00:00+08:00",
+          "detail": "公告仅相对时间，按可核实上线时间归档；12月20日12:00（UTC+8）上线Meme+专区，BASE网络。"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-20T18:35:52.578201+08:00",
+          "windowStart": "2026-12-18T18:00:00+08:00",
+          "windowEnd": "2026-12-20T18:35:52.578201+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
+          ],
+          "limitation": "主分类及发现正文已检查，附属分类和完整历史分页未穷尽。"
+        }
+      }
+    }
+  }
+}
