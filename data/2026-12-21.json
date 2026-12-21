@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-21T18:31:01.603655+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [
+        {
+          "token": "INTCUSDC、MUUSDC、NVDAUSDC、SKHYUSDC、SPCXUSDC、KORUUSDC",
+          "type": "股票及ETF永续合约",
+          "url": "https://www.binance.com/en/support/announcement/detail/0e19c1abd2b744f08b6be784a6484dc8",
+          "detail": "公告12月21日，页面时区未明不换算时分；12月23日17:30起每5分钟依次开盘至17:55（UTC+8）；最高杠杆依次25、50、50、50、75、25倍，USDC结算、24/7。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementDate"
+        }
+      ],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48",
+            "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
+            "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        },
+        "alpha": {
+          "status": "failed",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ],
+          "limitation": "本次官方token list请求HTTP 403，未复用旧快照。"
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [
+        {
+          "token": "xTENCENT/USDT、xJD/USDT、xMELI/USDT、xOXY/USDT",
+          "type": "现货",
+          "url": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
+          "detail": "公告12月21日，仅日期；Unified股票代币，12月22日15:00、15:30、16:00、16:30（UTC+8）依次开盘，各提前1小时预开盘。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementDate"
+        },
+        {
+          "token": "VT/USDT、CAT/USDT",
+          "type": "股票及ETF永续合约",
+          "url": "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
+          "detail": "公告12月21日，仅日期；当日18:00、18:15（UTC+8）依次开盘，USDT结算，杠杆上限未披露。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementDate"
+        },
+        {
+          "token": "xSKHY/USDⓈ、xDRAM/USDⓈ、xNVDA/USDⓈ、xMETA/USDⓈ",
+          "type": "现货",
+          "url": "https://www.okx.com/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+          "detail": "公告12月21日，仅日期；Exchange OS链上现货，12月22日15:15（UTC+8）开盘。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementDate",
+          "launchAt": "2026-12-22T15:15:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings",
+            "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
+            "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings",
+            "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "PUMPUSDC",
+          "type": "永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903879",
+          "detail": "公告2026-12-21T14:58:56.625000+08:00（UTC+8）；官方API标题确认USDC合约及交易BOT已上线；独立开盘时间与杠杆上限未核实。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-21T14:58:56.625000+08:00"
+        },
+        {
+          "token": "ALGOUSDC",
+          "type": "永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903878",
+          "detail": "公告2026-12-21T14:58:50.442000+08:00（UTC+8）；官方API标题确认USDC合约及交易BOT已上线；独立开盘时间与杠杆上限未核实。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-21T14:58:50.442000+08:00"
+        },
+        {
+          "token": "TAOUSDC",
+          "type": "永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903877",
+          "detail": "公告2026-12-21T14:58:47.029000+08:00（UTC+8）；官方API标题确认USDC合约及交易BOT已上线；独立开盘时间与杠杆上限未核实。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-21T14:58:47.029000+08:00"
+        },
+        {
+          "token": "INJUSDC",
+          "type": "永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903876",
+          "detail": "公告2026-12-21T14:58:40.556000+08:00（UTC+8）；官方API标题确认USDC合约及交易BOT已上线；独立开盘时间与杠杆上限未核实。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-21T14:58:40.556000+08:00"
+        },
+        {
+          "token": "QNTUSDC",
+          "type": "永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903875",
+          "detail": "公告2026-12-21T14:58:37.910000+08:00（UTC+8）；官方API标题确认USDC合约及交易BOT已上线；独立开盘时间与杠杆上限未核实。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-21T14:58:37.910000+08:00"
+        },
+        {
+          "token": "FETUSDC",
+          "type": "永续合约",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903874",
+          "detail": "公告2026-12-21T14:58:33.601000+08:00（UTC+8）；官方API标题确认USDC合约及交易BOT已上线；独立开盘时间与杠杆上限未核实。",
+          "announcedDate": "2026-12-21",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-21T14:58:33.601000+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    },
+    "mexc": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-21T18:31:01.603655+08:00",
+          "windowStart": "2026-12-19T18:00:00+08:00",
+          "windowEnd": "2026-12-21T18:31:01.603655+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
+            "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
+          ],
+          "limitation": "主分类及发现正文已检查，完整附属分类和分页未穷尽；MEXC列表返回陈旧日期，未视为无新增。"
+        }
+      }
+    }
+  }
+}
