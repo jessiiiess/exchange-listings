@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T18:31:49.261595+08:00",
+  "updatedAt": "2026-12-23T18:33:00.070212+08:00",
   "exchanges": {
     "binance": {
       "listings": [],
@@ -9,41 +9,35 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48",
             "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
             "https://www.binance.com/en/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         },
         "alpha": {
-          "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "status": "failed",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。",
-          "recordsChecked": 690,
-          "offlineRecords": 325,
-          "missingListingTime": 0,
-          "includesOfflineRecords": true,
-          "basis": "listingTime",
-          "latestListing": "2026-12-11T17:00:00+08:00"
+          "limitation": "本次token list请求HTTP 403，未复用旧快照。"
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     },
@@ -52,15 +46,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings",
             "https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
             "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     },
@@ -78,13 +72,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     },
@@ -93,14 +87,14 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings",
             "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     },
@@ -109,15 +103,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
             "https://www.gate.com/zh/announcements/tradfi"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     },
@@ -149,18 +143,27 @@
           "announcedDate": "2026-12-22",
           "timeBasis": "announcementTime",
           "announcedAt": "2026-12-22T02:41:00.185000+08:00"
+        },
+        {
+          "token": "STRATO (STRATO)",
+          "type": "现货",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603903960",
+          "detail": "官方API公告2026-12-22T20:00:30+08:00（UTC+8）；首发上线RWA专区，具体交易对及开盘时分尚未核实。",
+          "announcedDate": "2026-12-22",
+          "timeBasis": "announcementTime",
+          "announcedAt": "2026-12-22T20:00:30+08:00"
         }
       ],
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     },
@@ -178,15 +181,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-22T18:31:49.261595+08:00",
-          "windowStart": "2026-12-20T18:00:00+08:00",
-          "windowEnd": "2026-12-22T18:31:49.261595+08:00",
+          "checkedAt": "2026-12-23T18:33:00.070212+08:00",
+          "windowStart": "2026-12-21T18:00:00+08:00",
+          "windowEnd": "2026-12-23T18:33:00.070212+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540378",
             "https://www.mexc.com/announcements/article/first-in-market-17827791540377"
           ],
-          "limitation": "主分类及发现正文已检查；附属分类和完整分页未穷尽。"
+          "limitation": "主分类及发现正文已检查，完整附属分类与分页未穷尽；Binance公告页重定向，Bitget响应结构改变且分页未完成。"
         }
       }
     }
