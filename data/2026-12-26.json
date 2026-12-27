@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T18:33:02.503197+08:00",
+  "updatedAt": "2026-12-27T18:27:44.391900+08:00",
   "exchanges": {
     "binance": {
       "listings": [],
@@ -9,39 +9,34 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://www.binance.com/en/support/announcement/list/48"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。公告页重定向。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         },
         "alpha": {
-          "status": "no_matches_in_returned_records",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "status": "failed",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
           ],
-          "limitation": "本次全量返回快照按listingTime核查，含offline；快照不保证已移除历史。",
-          "recordsChecked": 690,
-          "offlineRecords": 325,
-          "missingListingTime": 0,
-          "includesOfflineRecords": true,
-          "basis": "listingTime",
-          "latestListing": "2026-12-11T17:00:00+08:00"
+          "limitation": "本次全量API请求HTTP403，未复用旧快照。",
+          "basis": "listingTime"
         },
         "wallet": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://t.me/s/binance_wallet_announcements"
           ],
-          "limitation": "官方Telegram近期帖子已检查，未取得完整TGE/Pre-TGE历史；未使用onlineTge推断日期。"
+          "limitation": "已检查官方Telegram近期帖子，完整TGE历史不可得。"
         }
       }
     },
@@ -50,13 +45,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://www.okx.com/help/section/announcements-new-listings"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         }
       }
     },
@@ -65,13 +60,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://announcements.bybit.com/en/?category=new_crypto"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         }
       }
     },
@@ -80,13 +75,13 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://www.kucoin.com/announcement/new-listings"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         }
       }
     },
@@ -95,9 +90,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://www.gate.com/zh/announcements/newspotlistings",
             "https://www.gate.com/zh/announcements/newfutureslistings",
@@ -105,7 +100,7 @@
             "https://www.gate.com/zh/announcements/cfd",
             "https://www.gate.com/zh/announcements/article/103496"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         }
       }
     },
@@ -139,9 +134,9 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10",
             "https://www.bitget.com/support/categories/360002621832",
@@ -157,7 +152,7 @@
             "https://www.bitget.com/zh-CN/support/articles/12560603904258",
             "https://www.bitget.com/zh-CN/support/articles/12560603904255"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         }
       }
     },
@@ -166,15 +161,15 @@
       "verification": {
         "listings": {
           "status": "partial_check",
-          "checkedAt": "2026-12-26T18:33:02.503197+08:00",
-          "windowStart": "2026-12-24T18:00:00+08:00",
-          "windowEnd": "2026-12-26T18:33:02.503197+08:00",
+          "checkedAt": "2026-12-27T18:27:44.391900+08:00",
+          "windowStart": "2026-12-25T18:00:00+08:00",
+          "windowEnd": "2026-12-27T18:27:44.391900+08:00",
           "sources": [
             "https://www.mexc.com/announcements/new-listings",
             "https://www.mexc.com/announcements/new-listings?page=2",
             "https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548"
           ],
-          "limitation": "本次检查官方主列表；附属分类及完整分页未穷尽。"
+          "limitation": "本次检查官方主列表，附属分类与完整分页未穷尽。"
         }
       }
     }
