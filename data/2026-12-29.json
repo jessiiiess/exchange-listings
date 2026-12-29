@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T18:35:23.600507+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        },
+        "alpha": {
+          "status": "no_matches_in_returned_records",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ],
+          "limitation": "本次全量快照含offline，按listingTime核查；快照不保证已移除历史。",
+          "basis": "listingTime",
+          "recordsChecked": 690,
+          "offlineRecords": 325,
+          "missingListingTime": 0,
+          "includesOfflineRecords": true,
+          "latestListing": "2026-12-11T17:00:00+08:00"
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "已检查官方Telegram近期帖子，完整TGE历史不可得。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi",
+            "https://www.gate.com/zh/announcements/cfd",
+            "https://www.gate.com/zh/announcements/article/103496"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [
+        {
+          "token": "rBHE/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603904558",
+          "detail": "公告12月29日11:41（UTC+8，官方API createdTime）；现货跟单已支持所列交易对，独立开通时分未披露。",
+          "timeBasis": "announcement",
+          "announcedAt": "2026-12-29T11:41:00+08:00"
+        },
+        {
+          "token": "rMNKD/USDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.bitget.com/zh-CN/support/articles/12560603904535",
+          "detail": "公告12月29日03:46（UTC+8，官方API createdTime）；现货跟单已支持所列交易对，独立开通时分未披露。",
+          "timeBasis": "announcement",
+          "announcedAt": "2026-12-29T03:46:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10",
+            "https://www.bitget.com/support/categories/360002621832",
+            "https://www.bitget.com/support/sections/12508313443483/2",
+            "https://www.bitget.com/support/sections/12508313443483/3",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904298",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904271",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904269",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904265",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904263",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904262",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904259",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904258",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904255"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "mexc": {
+      "listings": [
+        {
+          "token": "Impossible Cloud Network Token (ICNT) / ICNT/USDT",
+          "type": "现货",
+          "url": "https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599",
+          "detail": "仅相对公告时间，按上线时间归档；12月29日14:35（UTC+8）开盘，Assessment Zone考核区。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-29T14:35:00+08:00"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-29T18:35:23.600507+08:00",
+          "windowStart": "2026-12-27T18:00:00+08:00",
+          "windowEnd": "2026-12-29T18:35:23.600507+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings",
+            "https://www.mexc.com/announcements/new-listings?page=2",
+            "https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548"
+          ],
+          "limitation": "本次检查官方主列表；附属分类与完整分页未穷尽。"
+        }
+      }
+    }
+  }
+}
