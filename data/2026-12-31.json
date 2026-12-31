@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T18:27:38.743472+08:00",
+  "exchanges": {
+    "binance": {
+      "listings": [],
+      "alpha": [],
+      "wallet": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/list/48"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        },
+        "alpha": {
+          "status": "failed",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list"
+          ],
+          "limitation": "本次重新调用全量API返回HTTP403，未复用旧计数。",
+          "basis": "listingTime"
+        },
+        "wallet": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://t.me/s/binance_wallet_announcements"
+          ],
+          "limitation": "官方Telegram近期帖子已检查，完整TGE历史不可得。"
+        }
+      }
+    },
+    "okx": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://www.okx.com/help/section/announcements-new-listings"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "bybit": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://announcements.bybit.com/en/?category=new_crypto"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "kucoin": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://www.kucoin.com/announcement/new-listings"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "gateio": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://www.gate.com/zh/announcements/newspotlistings",
+            "https://www.gate.com/zh/announcements/newfutureslistings",
+            "https://www.gate.com/zh/announcements/tradfi",
+            "https://www.gate.com/zh/announcements/cfd",
+            "https://www.gate.com/zh/announcements/article/103496"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "bitget": {
+      "listings": [],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://api.bitget.com/api/v2/public/annoucements?language=zh_CN&annType=coin_listings&limit=10",
+            "https://www.bitget.com/support/categories/360002621832",
+            "https://www.bitget.com/support/sections/12508313443483/2",
+            "https://www.bitget.com/support/sections/12508313443483/3",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904298",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904271",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904269",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904265",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904263",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904262",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904259",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904258",
+            "https://www.bitget.com/zh-CN/support/articles/12560603904255"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        }
+      }
+    },
+    "mexc": {
+      "listings": [
+        {
+          "token": "HKT",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540632",
+          "detail": "仅相对公告时间，按上线时间归档；12月31日10:40（UTC+8）开盘；INK网络。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-31T10:40:00+08:00"
+        },
+        {
+          "token": "QUOTRON",
+          "type": "Meme+",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540643",
+          "detail": "仅相对公告时间，按上线时间归档；12月31日11:25（UTC+8）开盘；INK网络。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-31T11:25:00+08:00"
+        },
+        {
+          "token": "HKTUSDT",
+          "type": "永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540646",
+          "detail": "仅相对公告时间，按上线时间归档；12月31日12:40（UTC+8）开盘；创新区、最高20倍、全仓/逐仓。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-31T12:40:00+08:00"
+        },
+        {
+          "token": "QUOTRONUSDT",
+          "type": "永续合约",
+          "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540648",
+          "detail": "仅相对公告时间，按上线时间归档；12月31日12:40（UTC+8）开盘；创新区、最高20倍、全仓/逐仓。",
+          "timeBasis": "listingTime",
+          "launchAt": "2026-12-31T12:40:00+08:00"
+        },
+        {
+          "token": "HKTUSDT、QUOTRONUSDT",
+          "type": "跟单新增交易对",
+          "url": "https://www.mexc.com/announcements/article/mexc-copy-trade-now-supports-hkt-and-quotron-usdt-m-futures-17827791540653",
+          "detail": "公告12月31日，仅相对时间；USDT合约跟单新增2对，最高均20倍，独立开通时分未披露。",
+          "timeBasis": "announcementDate",
+          "announcedDate": "2026-12-31"
+        }
+      ],
+      "verification": {
+        "listings": {
+          "status": "partial_check",
+          "checkedAt": "2026-12-31T18:27:38.743472+08:00",
+          "windowStart": "2026-12-29T18:00:00+08:00",
+          "windowEnd": "2026-12-31T18:27:38.743472+08:00",
+          "sources": [
+            "https://www.mexc.com/announcements/new-listings",
+            "https://www.mexc.com/announcements/new-listings?page=2",
+            "https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548"
+          ],
+          "limitation": "官方主列表及发现正文已检查；附属分类与完整分页未穷尽。"
+        }
+      }
+    }
+  }
+}
